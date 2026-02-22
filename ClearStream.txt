@@ -1,0 +1,35 @@
+ClearStream
+
+ClearStream is:
+
+A CTS-based End-of-Day (EOD) and Beginning-of-Day (BOD) batch settlement engine that automates cheque clearing, reconciliation, and financial closure using scheduled jobs and multithreaded processing.
+-----------------------------------
+
+Fancy Product Name (Portfolio / Resume)
+ClearStream Batch Settlement Engine
+
+Why this works:
+
+“Clear” → Cheque clearing
+
+“Stream” → Processing pipeline
+
+“Batch Settlement Engine” → Sounds enterprise
+=======================================
+
+                ┌──────────────────┐
+                │   API Gateway    │
+                └─────────┬────────┘
+                          │
+        ┌─────────────────┼─────────────────┐
+        ▼                 ▼                 ▼
+┌──────────────┐  ┌──────────────┐  ┌──────────────┐
+│ EOD Service  │  │ BOD Service  │  │ Retry Service│
+└──────┬───────┘  └──────┬───────┘  └──────┬───────┘
+       │                  │                  │
+       ▼                  ▼                  ▼
+                ┌──────────────────┐
+                │  Settlement DB   │
+                └──────────────────┘
+
+=================================================

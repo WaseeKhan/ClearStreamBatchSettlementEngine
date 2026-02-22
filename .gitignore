@@ -1,0 +1,17 @@
+# Maven
+target/
+
+# Logs
+*.log
+
+# Mac
+.DS_Store
+
+# IDE
+.vscode/
+
+# Environment
+application-local.yml
+
+# Text File
+*.txt
